@@ -1,0 +1,11 @@
+# Environment Configuration
+# Copy this file to application-local.properties and fill in your Azure app registration details
+
+# Azure AD Configuration
+AZURE_TENANT_ID=your-tenant-id-here
+AZURE_CLIENT_ID=your-backend-api-client-id-here
+AZURE_CLIENT_SECRET=your-backend-api-client-secret-here
+AZURE_APP_ID_URI=api://your-backend-api-client-id-here
+
+# For local development, you can create application-local.properties
+# and set spring.profiles.active=local to use local configuration
